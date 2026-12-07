@@ -5,4 +5,5 @@ Repositório público dedicado exclusivamente à distribuição oficial do pacot
 - **Aplicativo:** PontoVisão Mobile (Produção)
 - **Identificador:** `br.com.pontovisao.mobile`
 - **Página oficial de download:** https://pontovisao-web.web.app/baixar
-- **SHA-256:** `43bc90416dee70dfaf25b17c4a1fa7b5b56edd494cf5a1a8ae01f0a6b9ac91ce`
+- **Download direto:** https://raw.githubusercontent.com/yuricristian107-alt/pontovisao-releases/main/PontoVisao.apk
+- **SHA-256:** `f5d2013283bfeb38462a29f64482e839cee2d77d101e8e7fb1994ee50468e326`
